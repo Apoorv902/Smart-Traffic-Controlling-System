@@ -1,5 +1,4 @@
 #include<stdio.h>
-#include<conio.h>
 #define MAX 20
 
 int north[MAX] , west[MAX] , east[MAX], south[MAX];
